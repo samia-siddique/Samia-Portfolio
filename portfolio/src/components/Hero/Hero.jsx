@@ -46,17 +46,20 @@ const Hero = () => {
                 </p>
 
                 <div className="hero-btns">
-                    <button className='cv-btn'>cv</button>
-                        <a
-                            href="https://www.linkedin.com/in/samia-siddique/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="linkedin-btn"
-                        >
-                            LinkedIn
-                        </a>
+                    <a href="/Samia Siddique.pdf"
+                        download="Samia_Siddique_Resume.pdf" className='cv-btn'
+                    > cv </a>
+
+                    <a
+                        href="https://www.linkedin.com/in/samia-siddique/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="linkedin-btn"
+                    >
+                        LinkedIn
+                    </a>
                 </div>
-            </div>
+            </div >
         </>
     )
 }
