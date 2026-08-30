@@ -3,6 +3,7 @@ import Hero from '../Hero/Hero'
 import Projects from '../Projects/Projects'
 import Skills from '../Skills/Skills'
 import Footer from '../Footer/Footer'
+import SunbeamLahore from '../SunbeamLahore/SunbeamLahore'
 
 const Home = () => {
 
@@ -10,6 +11,7 @@ const Home = () => {
         <>
             <Hero />
             <Projects />
+            <SunbeamLahore />
             <Skills />
             <Footer />
 

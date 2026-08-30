@@ -1,0 +1,216 @@
+.sunbeam {
+    width: min(1150px, 92%);
+    margin: 0 auto;
+    padding: 110px 0;
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.sunbeam-left {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.sunbeam-heading {
+    margin-bottom: 2px;
+}
+
+.sunbeam-heading h2 {
+    font-family: var(--font-heading);
+    font-size: 3.2rem;
+    line-height: 1;
+    color: var(--heading);
+    margin-bottom: 9px;
+}
+
+.sunbeam-heading p {
+    color: var(--mocha);
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+}
+
+.sunbeam-intro {
+    max-width: 500px;
+    color: var(--text);
+    font-size: 0.96rem;
+    line-height: 1.8;
+}
+
+.sunbeam-intro strong {
+    color: var(--brown);
+    font-weight: 700;
+}
+
+.sunbeam-taught h3,
+.sunbeam-result h3 {
+    font-family: var(--font-heading);
+    color: var(--brown);
+    font-size: 1.25rem;
+    margin-bottom: 13px;
+}
+
+
+
+.sunbeam-taught {
+    padding: 20px 0;
+    border-top: 1px solid var(--beige);
+    border-bottom: 1px solid var(--beige);
+}
+
+.sunbeam-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.sunbeam-skills span {
+    padding: 7px 12px;
+    border: 1px solid var(--beige);
+    border-radius: 50px;
+    background: var(--bg-card);
+    color: var(--text);
+    font-size: 0.73rem;
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+.sunbeam-skills span:hover {
+    background: var(--beige);
+    transform: translateY(-2px);
+}
+
+.sunbeam-result {
+    padding: 19px 20px;
+    background: var(--bg-card);
+    border: 1px solid var(--beige);
+    border-radius: 18px;
+    margin: -10px;
+}
+
+.sunbeam-result p {
+    color: var(--text);
+    font-size: 0.91rem;
+    line-height: 1.7;
+}
+
+.sunbeam-result strong {
+    color: var(--brown);
+}
+
+.sunbeam-right {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    grid-template-rows: 360px 170px 200px;
+    gap: 18px;
+}
+
+.sunbeam-image-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    background: var(--bg-card);
+    box-shadow: 0 12px 35px rgba(62, 50, 44, 0.07);
+    transition: 0.35s ease;
+}
+
+.sunbeam-image-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(62, 50, 44, 0.11);
+}
+
+.sunbeam-image-card img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: 0.3s ease;
+}
+
+.sunbeam-image-card:hover img {
+    transform: scale(1.02);
+}
+
+.teaching-img {
+    grid-column: 1 / 3;
+    grid-row: 1;
+}
+
+.shirts-img {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.learning-img {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.group-img {
+    grid-column: 1;
+    grid-row: 3;
+}
+
+.slides-img {
+    grid-column: 2;
+    grid-row: 3;
+}
+
+.sunbeam-image-label {
+    position: absolute;
+    left: 14px;
+    bottom: 14px;
+    padding: 7px 12px;
+    border-radius: 50px;
+    background: rgba(253, 249, 244, 0.619);
+    backdrop-filter: blur(8px);
+    color: var(--heading);
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+
+@media (max-width: 768px) {
+    .sunbeam {
+        width: 90%;
+        padding: 65px 0;
+        gap: 45px;
+    }
+
+    .sunbeam-left {
+        gap: 22px;
+    }
+
+    .sunbeam-heading h2 {
+        font-size: 2.4rem;
+    }
+
+    .sunbeam-intro {
+        font-size: 0.9rem;
+        line-height: 1.7;
+    }
+
+    .sunbeam-right {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 220px 145px 145px;
+        gap: 10px;
+    }
+
+    .sunbeam-image-card {
+        border-radius: 16px;
+    }
+
+    .sunbeam-result {
+        padding: 17px;
+    }
+
+    .sunbeam-image-label {
+        left: 10px;
+        bottom: 10px;
+        font-size: 0.64rem;
+    }
+}
