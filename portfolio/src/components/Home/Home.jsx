@@ -14,7 +14,6 @@ const Home = () => {
             <SunbeamLahore />
             <Skills />
             <Footer />
-
         </>
     )
 }
