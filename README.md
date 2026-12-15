@@ -1,4 +1,4 @@
-﻿# Personal Portfolio
+# Personal Portfolio
 
 A personal portfolio website built to showcase my projects, skills, certificates, and contact information. The goal of this portfolio is to have one place where people can learn about me, see the projects I've worked on, and easily get in touch.
 
